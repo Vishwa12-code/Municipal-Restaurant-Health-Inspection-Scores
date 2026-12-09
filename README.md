@@ -1,5 +1,4 @@
 # Municipal-Restaurant-Health-Inspection-Scores
-# Municipal Restaurant Health Inspection Scores
 
 ## Project Overview
 This project focuses on cleaning, processing, and analyzing municipal restaurant health inspection data using Python. The goal is to identify food safety risks, analyze restaurant inspection scores, classify inspection grades, and understand public health performance across different postal code areas.
